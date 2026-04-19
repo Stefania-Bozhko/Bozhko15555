@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bozhko15 - Ввод данных"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Имя:"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp" />
+
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введите имя"
+        android:inputType="textPersonName" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Компания:"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp" />
+
+    <EditText
+        android:id="@+id/etCompany"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введите компанию"
+        android:inputType="text" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Возраст:"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp" />
+
+    <EditText
+        android:id="@+id/etAge"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введите возраст"
+        android:inputType="number" />
+
+    <Button
+        android:id="@+id/btnToSecond"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Перейти к SecondActivity (простые данные)"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/btnToThird"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Перейти к ThirdActivity (Serializable)"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnToFourth"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Перейти к FourthActivity (Parcelable)"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Результат будет здесь"
+        android:textSize="16sp"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:padding="12dp"
+        android:background="#E0E0E0" />
+
+</LinearLayout>
